@@ -243,11 +243,57 @@ img { max-width: 100%; }
 .hx-submit:hover { background: #9c4522; }
 .hx-status { margin: 0; min-height: 1.2em; font-size: 14px; }
 
+/* ---------- Sections ---------- */
+.sec { padding: 56px 0 60px; background: var(--paper); }
+.sec.alt { background: var(--tint); }
+.sec-in { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+.sec h2 {
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  font-size: clamp(26px, 3vw, 34px);
+  border-bottom: var(--rule);
+}
+
+/* Services: ruled rows, whole row is one link */
+.sv-intro { margin: 0 0 8px; max-width: 760px; }
+.sv-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) 340px;
+  column-gap: 32px;
+  align-items: center;
+  padding: 26px 0;
+  border-bottom: var(--rule);
+  color: var(--ink);
+  text-decoration: none;
+}
+.sv-row:last-child { border-bottom: 0; }
+.sv-num {
+  font: 700 54px/1 var(--head);
+  color: var(--olive);
+  align-self: start;
+}
+.sv-text h3 { margin: 0 0 8px; font-size: 23px; }
+.sv-text p { margin: 0 0 10px; }
+.sv-more { font-weight: 700; color: var(--olive); }
+.sv-more::after { content: " \2192"; }
+.sv-row:hover h3,
+.sv-row:focus-visible h3 { text-decoration: underline; text-underline-offset: 4px; }
+.sv-row:hover .sv-more { text-decoration: underline; text-underline-offset: 3px; }
+.sv-row img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  display: block;
+}
+
 /* ---------- Existing copy, held here until each section is rebuilt ---------- */
 .holding {
-  max-width: 860px;
-  margin: 0 auto;
-  padding: 52px 24px 28px;
+  max-width: none;
+  margin: 0;
+  background: var(--tint);
+  padding: 52px max(24px, calc((100% - 860px) / 2)) 28px;
 }
 .holding h2 { font-size: 30px; margin: 0 0 18px; }
 .holding p { margin: 0 0 18px; }
@@ -266,7 +312,16 @@ img { max-width: 100%; }
   .hx-sign h1 { font-size: clamp(24px, 6.6vw, 40px); }
   .hx-sign p { font-size: 15px; }
 }
+@media (max-width: 899px) {
+  .sv-row { grid-template-columns: 44px minmax(0, 1fr); row-gap: 14px; }
+  .sv-row img { grid-column: 1 / -1; order: 3; }
+  .sv-num { font-size: 40px; }
+}
 @media (max-width: 719px) {
+  .sec { padding: 40px 0 44px; }
+  .sv-row { grid-template-columns: 28px minmax(0, 1fr); column-gap: 14px; padding: 22px 0; }
+  .sv-num { font-size: 32px; }
+  .sv-text h3 { font-size: 21px; }
   .hd-in { height: 56px; padding: 0 16px 0 104px; gap: 10px; }
   .hd-logo { left: 16px; padding: 6px 8px 8px; }
   .hd-logo img { width: 62px; }

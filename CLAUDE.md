@@ -83,7 +83,7 @@ every page has moved.
   how it works, cost, trust, then FAQ, local, unique sections, service
   area, final CTA. Services are ruled rows: a large Bitter numeral, the
   text and "Learn more", and a 16:9 photo on the right, with the whole row
-  one link. Single wide column (max 1080px), alternating paper and tint
+  one link. Single wide column (max 1180px), alternating paper and tint
   bands, one dark olive band for the cost figures and one for the final
   CTA. Service pages follow the same family.
 - **Section rhythm:** left-aligned plain Bitter headings over a dotted
