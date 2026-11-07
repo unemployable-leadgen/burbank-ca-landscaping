@@ -26,7 +26,7 @@
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     status.textContent = 'Sending...';
-    status.style.color = '#2b2b26';
+    status.style.color = '#232417';
 
     var data = new FormData(form);
 
@@ -38,16 +38,16 @@
       .then(function (response) {
         if (response.ok) {
           status.textContent = "Thanks! We'll be in touch shortly.";
-          status.style.color = '#2d4a34';
+          status.style.color = '#565d1f';
           form.reset();
         } else {
           status.textContent = 'Something went wrong. Please call us instead.';
-          status.style.color = '#a3521f';
+          status.style.color = '#b4532a';
         }
       })
       .catch(function () {
         status.textContent = 'Something went wrong. Please call us instead.';
-        status.style.color = '#a3521f';
+        status.style.color = '#b4532a';
       });
   });
 })();

@@ -22,7 +22,11 @@
   <meta name="twitter:image" content="https://burbanklandscaping.net/images/landscaping-burbank-ca-og.jpg">
 
   <link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700&family=Libre+Franklin:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,51 +68,101 @@
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <a href="/" class="logo"><img src="/images/burbank-landscaping-co-logo.png" alt="Burbank Landscaping Co logo" width="70" height="56"><span class="logo-text">Burbank Landscaping Co</span></a>
-      <nav class="main-nav" id="main-nav">
+  <header class="hd">
+    <div class="hd-in">
+      <a href="/" class="hd-logo"><img src="/images/burbank-landscaping-co-logo.png" alt="Burbank Landscaping Co logo" width="92" height="74"></a>
+      <nav class="hd-nav" id="main-nav">
         <a href="/">Home</a>
         <a href="#services">Services</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a href="tel:+18573713693" class="call-badge">
-        <span class="call-badge-icon" aria-hidden="true">📞</span>
-        <span class="call-badge-text">
-          <span class="call-badge-label">CALL NOW</span>
-          <span class="call-badge-number">(857) 371-3693</span>
-        </span>
-      </a>
-      <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="tel:+18573713693" class="hd-call" aria-label="Call (857) 371-3693"><span class="hd-call-long">Call (857) 371-3693</span><span class="hd-call-short">Call now</span></a>
+      <button class="hd-menu" id="mobile-menu-toggle" aria-label="Open menu" aria-expanded="false">Menu</button>
     </div>
   </header>
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero">
-      <img class="hero-photo" src="/images/landscaping-burbank-ca-hero.jpg" alt="drought-tolerant landscaping in a Burbank California backyard" fetchpriority="high">
-      <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <h1>Burbank Landscaping Co</h1>
-        <p class="hero-subhead">Water-wise yards built for Burbank's climate</p>
-        <div class="hero-actions">
-          <a href="tel:+18573713693" class="hero-phone-btn">
-            <span aria-hidden="true">📞</span> (857) 371-3693
-          </a>
-          <a href="#contact" class="cta-button">GET A FREE QUOTE</a>
+    <!-- HERO: photo band with the sign, then phone, quote form and six specifics -->
+    <section class="hx">
+      <div class="hx-band">
+        <picture>
+          <source media="(max-width: 719px)" srcset="/images/landscaping-burbank-ca-hero-mobile.webp" width="800" height="560">
+          <img src="/images/landscaping-burbank-ca-hero.webp" alt="landscaping in Burbank CA with olive trees, agave and a gravel path" width="1600" height="440" fetchpriority="high">
+        </picture>
+        <div class="hx-band-in">
+          <div class="hx-sign">
+            <h1>Burbank Landscaping Co</h1>
+            <p>Water-wise yards built for Burbank's climate</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hx-body" id="contact">
+        <div class="hx-call">
+          <a href="tel:+18573713693" class="hx-phone">Call (857) 371-3693</a>
+          <p>Or send the form for a free written estimate.</p>
+        </div>
+
+        <div class="hx-form">
+          <p class="hx-form-title">Get a free quote</p>
+          <form id="quote-form" action="https://unemployable-leadgen-form-handler.davideforestali.workers.dev/submit" method="POST">
+            <div>
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div>
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+              <label for="service">Desired service</label>
+              <select id="service" name="service">
+                <option value="Landscape Design & Installation">Landscape Design &amp; Installation</option>
+                <option value="Drought-Tolerant Landscaping & Turf Removal">Drought-Tolerant Landscaping &amp; Turf Removal</option>
+                <option value="Artificial Turf Installation">Artificial Turf Installation</option>
+                <option value="Sprinkler & Irrigation Repair">Sprinkler &amp; Irrigation Repair</option>
+                <option value="Sod Installation">Sod Installation</option>
+                <option value="Lawn Care & Maintenance">Lawn Care &amp; Maintenance</option>
+                <option value="Not Sure / Other">Not Sure / Other</option>
+              </select>
+            </div>
+            <div class="full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="2"></textarea>
+            </div>
+            <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true">
+              <label for="_gotcha">Leave this field empty</label>
+              <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="full">
+              <button type="submit" class="hx-submit">Get my free quote</button>
+              <p class="hx-status" id="form-status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+
+        <div class="hx-specs">
+          <p><strong>What it costs.</strong> Residential landscaping runs about $4 to $12 per square foot, artificial grass $6 to $17 and new sod $1 to $2. <small>(HomeGuide, 2026)</small></p>
+          <p><strong>What we do.</strong> Landscape design, drought-tolerant planting and turf removal, artificial turf, sod, sprinkler repair and regular lawn care.</p>
+          <p><strong>Free written estimate.</strong> We walk your yard, measure, take photos and send a written estimate. No pressure and no guesswork.</p>
+          <p><strong>Hillside prep.</strong> On Verdugo foothill lots we check drainage and grading before we choose a single plant.</p>
+          <p><strong>Lawn rebate.</strong> Burbank Water and Power pays up to $3 per square foot to replace lawn, with a 250 square foot minimum. Apply before you start. <small>(BWP)</small></p>
+          <p><strong>Where we work.</strong> Burbank, Glendale, North Hollywood, Toluca Lake and Studio City.</p>
         </div>
       </div>
     </section>
 
-    <!-- FIRST CONTENT SECTION + CONTACT FORM -->
-    <section class="intro-form-section" id="contact">
-      <div class="intro-form-inner">
-        <div class="intro-column">
-          <h2>Landscaping Services in Burbank, CA</h2>
-          <p>Is your yard fighting a losing battle against Burbank's dry summers and thirsty plants from decades ago? <strong>Burbank Landscaping Co</strong> designs and installs water-wise landscapes for local homeowners, turning tired, overgrown yards into low-maintenance outdoor spaces built to handle Southern California heat and water restrictions.</p>
+    <!-- HOLDING: the original intro copy, unchanged, until each section is rebuilt.
+         Contains 3 partner backlinks (landscaping, retaining wall contractor,
+         property management). Keep every anchor when this is rewritten. -->
+    <section class="holding">
+      <h2>Landscaping Services in Burbank, CA</h2>
+      <p>Is your yard fighting a losing battle against Burbank's dry summers and thirsty plants from decades ago? <strong>Burbank Landscaping Co</strong> designs and installs water-wise landscapes for local homeowners, turning tired, overgrown yards into low-maintenance outdoor spaces built to handle Southern California heat and water restrictions.</p>
 
           <p>We handle every part of the job, from the first sketch to the final walk-through. Our crews design and install <strong>drought-tolerant landscapes</strong>, repair and upgrade irrigation systems, lay new sod, install artificial turf, and keep lawns healthy through regular maintenance. Whether you want a full yard renovation or just need your sprinklers fixed before summer, we show up on time, explain your options in plain language, and leave the site clean when we're done.</p>
 
@@ -125,45 +179,6 @@
           <p>You don't need a disaster of a yard to call us. Some homeowners reach out because their sprinkler system leaks every time it runs. Others are tired of mowing a lawn that never looks as good as the neighbor's, or they're getting ready to sell, or handing a rental over to a <a href="https://www.medfordmapropertymanagement.com/" target="_blank" rel="noopener">property management</a> company, and want the yard to make a strong first impression. When you call, we'll ask a few questions about your property and schedule a time to walk the site with you in person. We measure, take photos, listen to what you want, and follow up with a written estimate, no pressure and no guesswork.</p>
 
           <p>A new landscape is only half the job. Even drought-tolerant plants need some care while they establish roots, and irrigation systems drift out of adjustment over time as valves wear and pipes shift with the ground. We offer maintenance plans for the properties we install, so the yard still looks the way it did on day one two or three years later, not overgrown in some spots and bare in others. <strong>Call us today for a free quote and find out what your yard could look like this summer.</strong></p>
-        </div>
-
-        <div class="form-column">
-          <div class="quote-form-card">
-            <div class="quote-form-banner">GET A FREE QUOTE</div>
-            <form id="quote-form" action="https://unemployable-leadgen-form-handler.davideforestali.workers.dev/submit" method="POST">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" required>
-
-              <label for="phone">Phone</label>
-              <input type="tel" id="phone" name="phone" required>
-
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required>
-
-              <label for="service">Desired Service</label>
-              <select id="service" name="service">
-                <option value="Landscape Design & Installation">Landscape Design &amp; Installation</option>
-                <option value="Drought-Tolerant Landscaping & Turf Removal">Drought-Tolerant Landscaping &amp; Turf Removal</option>
-                <option value="Artificial Turf Installation">Artificial Turf Installation</option>
-                <option value="Sprinkler & Irrigation Repair">Sprinkler &amp; Irrigation Repair</option>
-                <option value="Sod Installation">Sod Installation</option>
-                <option value="Lawn Care & Maintenance">Lawn Care &amp; Maintenance</option>
-                <option value="Not Sure / Other">Not Sure / Other</option>
-              </select>
-
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="3"></textarea>
-
-              <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true">
-                <label for="_gotcha">Leave this field empty</label>
-                <input type="text" id="_gotcha" name="_gotcha" tabindex="-1" autocomplete="off">
-              </div>
-              <button type="submit" class="form-submit-btn">Get My Free Quote</button>
-              <p class="form-status" id="form-status" aria-live="polite"></p>
-            </form>
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- SERVICES SECTION -->

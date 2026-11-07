@@ -53,6 +53,51 @@ file.
 - **Pages:** homepage + one page per validated service. Follow the
   service page structure in content-writing-rules.md.
 
+## Design brief (design-variation.md)
+Written before any CSS. The legacy template (Segoe UI sans, dark header
+with accent pill, soft-shadow cards, dark-to-clear hero gradient) is being
+replaced page by page. New CSS lives in `css/site.css`; a page switches to
+it only when that page is rebuilt, and `css/style.css` is deleted once
+every page has moved.
+- **Palette:** olive-black ink `#232417`, olive `#565d1f` (primary),
+  limestone paper `#f3efe3` with a darker tint `#e6e2cc`, clay `#b4532a`
+  as the one highlight (call button and quote buttons only). Hue family:
+  yellow-green olive. The logo is green, so a green is unavoidable; the
+  nearest registry neighbor is waxahachie-tx-flooring (pine green), which
+  sits ~90 degrees away on the wheel.
+- **Type:** Bitter 700 (headings, slab-leaning serif) / Libre Franklin
+  400, 500, 700 (body). Two families, four weights, `display=swap`.
+- **Shape:** 10px radius everywhere, no borders on blocks (tonal paper
+  panels instead), dotted 1px olive rules between rows, no shadows.
+- **Header:** olive bar, nav right in paper-colored text, the logo on a
+  limestone tab that hangs below the bar, clay call button at the far
+  right, compact at phone width and never inside the collapsed menu.
+- **Hero treatment:** wide, short photo band (about 3.6:1, 220-260px tall) under the header with a
+  palette-tinted overlay that keeps the photo visible, H1 and subhead on
+  the photo in paper-colored text.
+- **Hero composition:** the form card overlaps the bottom edge of the
+  photo band on the right; the phone button and six bold-label specifics
+  sit left under the photo. All of it fits above the fold at a 1440x800
+  laptop.
+- **Page layout:** buyer-intent first. Order after the hero: services,
+  how it works, cost, trust, then FAQ, local, unique sections, service
+  area, final CTA. Services are ruled rows: a large Bitter numeral, the
+  text and "Learn more", and a 16:9 photo on the right, with the whole row
+  one link. Single wide column (max 1080px), alternating paper and tint
+  bands, one dark olive band for the cost figures and one for the final
+  CTA. Service pages follow the same family.
+- **Section rhythm:** left-aligned plain Bitter headings over a dotted
+  rule, no pre-title labels, no accent bars.
+- **Images:** 16:9 service photos and banners, 3:4 inline portraits,
+  3.6:1 hero band, bare 10px-radius images with no frame.
+- **Components:** steps as plain Bitter numerals in a ruled row, stats as
+  large plain figures with a small label (no tiles), FAQ always open in
+  two columns on desktop, trust points as ruled rows, tables with a heavy
+  olive rule under the header and hairlines between rows.
+- **Icons:** none. Numerals only.
+- **Call button:** fixed in the sticky header at every width, clay, solid,
+  `tel:` link.
+
 ## Related repos (never copy content from these — reference structure only)
 - Burbank, CA window cleaning site (sibling repo, same city, different
   trade). Different trade category with no common bundling pattern
