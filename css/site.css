@@ -412,6 +412,16 @@ img { max-width: 100%; }
 .lc-row h3 { margin: 0; font-size: 23px; }
 .lc-row p { margin: 0 0 12px; max-width: 720px; }
 
+/* Service area and final call to action */
+.sa p { margin: 0 0 14px; max-width: 760px; }
+.sec.ink { background: var(--ink); color: var(--paper); }
+.sec.ink h2 { color: var(--paper); border-bottom-color: rgba(243, 239, 227, 0.4); }
+.cta-text { margin: 0 !important; max-width: 680px; font-size: 19px; }
+.cta-row { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
+.cta-row .btn-clay { margin-top: 0; font-size: 20px; padding: 14px 28px; }
+.cta-form { color: var(--paper); font-weight: 500; font-size: 17px; text-decoration: underline; text-underline-offset: 4px; }
+.cta-form:hover { color: #fff; }
+
 /* ---------- Existing copy, held here until each section is rebuilt ---------- */
 .holding {
   max-width: none;
@@ -467,6 +477,7 @@ img { max-width: 100%; }
   .hw-steps li { grid-template-columns: 34px minmax(0, 1fr); column-gap: 14px; }
   .hw-num { font-size: 32px; }
   .btn-clay { display: block; text-align: center; }
+  .cta-text { font-size: 17px; }
   .hd-in { height: 56px; padding: 0 16px 0 104px; gap: 10px; }
   .hd-logo { left: 16px; padding: 6px 8px 8px; }
   .hd-logo img { width: 62px; }
