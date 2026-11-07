@@ -31,6 +31,9 @@ h1, h2, h3 {
 a { color: var(--olive); }
 img { max-width: 100%; }
 
+/* In-text links stay underlined so they read as links */
+.sec p a, .sec li a { text-decoration: underline; text-underline-offset: 3px; }
+
 /* ---------- Header ---------- */
 .hd {
   position: sticky;
@@ -412,6 +415,10 @@ img { max-width: 100%; }
 .lc-row h3 { margin: 0; font-size: 23px; }
 .lc-row p { margin: 0 0 12px; max-width: 720px; }
 
+.tot-h { margin: 38px 0 8px !important; font-size: 26px; }
+.tot-intro { margin: 0 0 8px; max-width: 760px; }
+.cl.tot { margin-bottom: 4px; }
+
 /* Service area and final call to action */
 .sa p { margin: 0 0 14px; max-width: 760px; }
 .sec.ink { background: var(--ink); color: var(--paper); }
@@ -450,16 +457,18 @@ img { max-width: 100%; }
   font-size: 14px !important;
 }
 
-/* ---------- Existing copy, held here until each section is rebuilt ---------- */
-.holding {
-  max-width: none;
-  margin: 0;
-  background: var(--paper);
-  padding: 52px max(24px, calc((100% - 860px) / 2)) 28px;
-}
-.holding h2 { font-size: 30px; margin: 0 0 18px; }
-.holding p { margin: 0 0 18px; }
-.holding .inline-photo-float { float: right; width: 280px; margin: 4px 0 14px 26px; border-radius: var(--radius); }
+/* About / approach block (the rewritten intro, kept high on the page) */
+.ab-lead p { margin: 0 0 14px; max-width: 800px; }
+.ab-lead { margin-bottom: 8px; }
+.ab-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; column-gap: 56px; align-items: start; margin-top: 18px; }
+.ab-text { max-width: 800px; }
+.ab-text h3, .ab-after h3 { margin: 18px 0 10px; font-size: 24px; }
+.ab-text p, .ab-after p { margin: 0 0 14px; }
+.ab-list { margin: 0 0 14px; padding-left: 20px; list-style: disc; }
+.ab-list li { margin: 0 0 6px; }
+.ab-list li::marker { color: var(--olive); }
+.ab-photo { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: var(--radius); margin-top: 22px; display: block; }
+.ab-after { max-width: 800px; margin-top: 10px; padding-top: 6px; border-top: var(--rule); }
 
 /* ---------- Phones and small tablets ---------- */
 @media (max-width: 899px) {
@@ -489,6 +498,8 @@ img { max-width: 100%; }
   .rb-grid { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
   .lc-cols { grid-template-columns: minmax(0, 1fr); row-gap: 26px; }
   .ft-in { grid-template-columns: 1fr 1fr; row-gap: 30px; }
+  .ab-grid { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
+  .ab-photo { max-width: 300px; margin-top: 4px; }
   .lc-row { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
   .qa-item:nth-child(2) { border-top: var(--rule); padding-top: 18px; }
   .ct thead { display: none; }
