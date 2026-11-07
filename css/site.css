@@ -422,6 +422,34 @@ img { max-width: 100%; }
 .cta-form { color: var(--paper); font-weight: 500; font-size: 17px; text-decoration: underline; text-underline-offset: 4px; }
 .cta-form:hover { color: #fff; }
 
+/* Footer */
+.ft { background: var(--olive); color: var(--paper); padding: 48px 0 22px; }
+.ft-in {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1.1fr 1.3fr 0.9fr 1.2fr;
+  column-gap: 40px;
+}
+.ft h2 { margin: 0 0 10px; padding: 0; border: 0; font-size: 20px; color: var(--paper); }
+.ft .ft-h2b { margin-top: 24px; }
+.ft p { margin: 0 0 12px; font-size: 15.5px; line-height: 1.55; color: var(--paper); }
+.ft a { color: var(--paper); }
+.ft-phone a { font: 700 22px var(--head); text-decoration: none; }
+.ft-phone a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ft-nav { display: flex; flex-direction: column; gap: 8px; }
+.ft-nav a { font-size: 15.5px; text-decoration: none; }
+.ft-nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ft-map iframe { display: block; width: 100%; height: 240px; border: 0; border-radius: var(--radius); }
+.ft-copy {
+  max-width: var(--wrap);
+  margin: 34px auto 0 !important;
+  padding: 16px 24px 0;
+  border-top: 1px dotted rgba(243, 239, 227, 0.5);
+  font-size: 14px !important;
+}
+
 /* ---------- Existing copy, held here until each section is rebuilt ---------- */
 .holding {
   max-width: none;
@@ -460,6 +488,7 @@ img { max-width: 100%; }
   .qa-grid { grid-template-columns: minmax(0, 1fr); }
   .rb-grid { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
   .lc-cols { grid-template-columns: minmax(0, 1fr); row-gap: 26px; }
+  .ft-in { grid-template-columns: 1fr 1fr; row-gap: 30px; }
   .lc-row { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
   .qa-item:nth-child(2) { border-top: var(--rule); padding-top: 18px; }
   .ct thead { display: none; }
@@ -478,6 +507,8 @@ img { max-width: 100%; }
   .hw-num { font-size: 32px; }
   .btn-clay { display: block; text-align: center; }
   .cta-text { font-size: 17px; }
+  .ft-in { grid-template-columns: minmax(0, 1fr); }
+  .ft { padding-top: 38px; }
   .hd-in { height: 56px; padding: 0 16px 0 104px; gap: 10px; }
   .hd-logo { left: 16px; padding: 6px 8px 8px; }
   .hd-logo img { width: 62px; }
