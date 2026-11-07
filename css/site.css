@@ -365,6 +365,19 @@ img { max-width: 100%; }
 .cl li { padding: 13px 0; border-bottom: var(--rule); }
 .cost-table ~ .sec .btn-clay { margin-top: 28px; }
 
+/* Trust: ruled rows, heading left and text right */
+.tr-row {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  column-gap: 56px;
+  padding: 24px 0;
+  border-bottom: var(--rule);
+}
+.tr-row:last-child { border-bottom: 0; }
+.tr-row h3 { margin: 0; font-size: 23px; }
+.tr-row p { margin: 0 0 10px; max-width: 720px; }
+.tr-row .tr-fact { margin: 0; font-weight: 700; color: var(--olive); }
+
 /* ---------- Existing copy, held here until each section is rebuilt ---------- */
 .holding {
   max-width: none;
@@ -399,6 +412,7 @@ img { max-width: 100%; }
   .split, .split.flip { grid-template-columns: minmax(0, 1fr); row-gap: 22px; }
   .split img, .split.flip img { order: 0; max-width: 300px; }
   .cl { grid-template-columns: 1fr; }
+  .tr-row { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
   .ct thead { display: none; }
   .ct, .ct tbody, .ct tr, .ct th, .ct td { display: block; width: 100%; }
   .ct tbody tr { padding: 16px 0; }
