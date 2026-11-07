@@ -288,11 +288,52 @@ img { max-width: 100%; }
   display: block;
 }
 
+/* How it works: plain numerals in ruled rows beside a portrait */
+.btn-clay {
+  display: inline-block;
+  margin-top: 26px;
+  padding: 13px 26px;
+  background: var(--clay);
+  color: var(--paper);
+  font: 700 17px var(--body);
+  text-decoration: none;
+  border-radius: var(--radius);
+}
+.btn-clay:hover { background: #9c4522; }
+.hw-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  column-gap: 64px;
+  align-items: start;
+}
+.hw-main h2 { margin-bottom: 18px; }
+.hw-intro { margin: 0 0 6px; max-width: 640px; }
+.hw-steps { list-style: none; margin: 0; padding: 0; }
+.hw-steps li {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  column-gap: 18px;
+  padding: 20px 0;
+  border-bottom: var(--rule);
+}
+.hw-steps li:last-child { border-bottom: 0; }
+.hw-num { font: 700 44px/1 var(--head); color: var(--olive); }
+.hw-steps h3 { margin: 0 0 6px; font-size: 21px; }
+.hw-steps p { margin: 0; }
+.hw-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-top: 8px;
+}
+
 /* ---------- Existing copy, held here until each section is rebuilt ---------- */
 .holding {
   max-width: none;
   margin: 0;
-  background: var(--tint);
+  background: var(--paper);
   padding: 52px max(24px, calc((100% - 860px) / 2)) 28px;
 }
 .holding h2 { font-size: 30px; margin: 0 0 18px; }
@@ -316,12 +357,17 @@ img { max-width: 100%; }
   .sv-row { grid-template-columns: 44px minmax(0, 1fr); row-gap: 14px; }
   .sv-row img { grid-column: 1 / -1; order: 3; }
   .sv-num { font-size: 40px; }
+  .hw-grid { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
+  .hw-photo { max-width: 360px; }
 }
 @media (max-width: 719px) {
   .sec { padding: 40px 0 44px; }
   .sv-row { grid-template-columns: 28px minmax(0, 1fr); column-gap: 14px; padding: 22px 0; }
   .sv-num { font-size: 32px; }
   .sv-text h3 { font-size: 21px; }
+  .hw-steps li { grid-template-columns: 34px minmax(0, 1fr); column-gap: 14px; }
+  .hw-num { font-size: 32px; }
+  .btn-clay { display: block; text-align: center; }
   .hd-in { height: 56px; padding: 0 16px 0 104px; gap: 10px; }
   .hd-logo { left: 16px; padding: 6px 8px 8px; }
   .hd-logo img { width: 62px; }
