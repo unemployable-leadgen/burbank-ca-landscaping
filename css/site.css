@@ -401,6 +401,17 @@ img { max-width: 100%; }
 .rb-cta { margin: 30px 0 0; max-width: 760px; font-weight: 500; }
 .rb-cols .btn-clay { margin-top: 18px; }
 
+/* Local: three columns with a plain figure on top, then a ruled row */
+.lc-intro { margin: 0 0 28px; max-width: 760px; }
+.lc-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 40px; }
+.lc-col { padding-top: 14px; border-top: var(--rule); }
+.lc-fig { display: block; font: 700 clamp(30px, 3.4vw, 44px)/1.05 var(--head); color: var(--olive); margin-bottom: 12px; }
+.lc-col h3 { margin: 0 0 8px; font-size: 21px; }
+.lc-col p { margin: 0; }
+.lc-row { display: grid; grid-template-columns: 300px minmax(0, 1fr); column-gap: 56px; margin-top: 36px; padding-top: 22px; border-top: var(--rule); }
+.lc-row h3 { margin: 0; font-size: 23px; }
+.lc-row p { margin: 0 0 12px; max-width: 720px; }
+
 /* ---------- Existing copy, held here until each section is rebuilt ---------- */
 .holding {
   max-width: none;
@@ -438,6 +449,8 @@ img { max-width: 100%; }
   .tr-row { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
   .qa-grid { grid-template-columns: minmax(0, 1fr); }
   .rb-grid { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }
+  .lc-cols { grid-template-columns: minmax(0, 1fr); row-gap: 26px; }
+  .lc-row { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
   .qa-item:nth-child(2) { border-top: var(--rule); padding-top: 18px; }
   .ct thead { display: none; }
   .ct, .ct tbody, .ct tr, .ct th, .ct td { display: block; width: 100%; }
