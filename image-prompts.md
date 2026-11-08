@@ -139,3 +139,21 @@ Alt text: N/A for all (social preview images, no alt attribute needed).
 **Still needed:** the Google Map embed in the footer is not an
 AI-generated photo, it's a real embed that goes live once the Google
 Business Profile is approved. No prompt needed for that block.
+
+---
+
+## Photos to source (new service pages, placeholders in place)
+
+The new pages ship with labeled placeholder images at the exact sizes
+below. To swap one, save your photo over the file with the same name
+(same format and pixel size). Look for real, well-lit, residential
+Southern California work, no readable text or logos, no close-up faces.
+
+### Hardscape & Paver Patios (`/services/hardscape-paver-patios`)
+| File | Size | What to look for | Alt text now in the page |
+|---|---|---|---|
+| `images/hardscape-paver-patios-burbank-ca-band.webp` | 1600x444 (3.6:1) | Wide, low-angle shot of a finished paver patio or walkway beside a stucco or tile-roof house. Keep the main subject in the middle and right of the frame; the left third sits under the page title box. | "paver patio and walkway beside a stucco home in Burbank CA" |
+| `images/hardscape-paver-patios-burbank-ca-band-mobile.webp` | 800x560 (10:7) | A tighter crop of the same patio (seating or dining set, edging visible). | same |
+| `images/paver-patio-closeup-burbank-ca.webp` | 480x640 (3:4 portrait) | Close-up of paver joints, a clean edge or a border course. | "close-up of paver joints and edging on a patio in a Burbank California yard" |
+| `images/hardscape-paver-patios-burbank-ca-row.webp` | 800x450 (16:9) | Same patio as the hero, framed wide. Used for the homepage services row. | "paver patio built by Burbank Landscaping Co" (set when the row is added) |
+| `images/hardscape-paver-patios-burbank-ca-og.jpg` | 1200x630 (JPG) | Same patio, social-share crop with the subject centered. | n/a (OG image) |
