@@ -43,22 +43,25 @@ file.
   sub-services found via competitor research; validate every
   candidate service with Google Trends before adding a page).
 - **City:** Burbank, California (San Fernando Valley city, hot dry
-  summers and mild winters, mostly single-family homes on established
-  lots with older, sometimes overgrown or drought-stressed
-  landscaping, strong local emphasis on water-wise/drought-tolerant
+  summers and mild winters, a mix of single-family homes and
+  multi-unit housing (about half of units are multi-unit), with the single-family
+  lots often older, sometimes overgrown or drought-stressed,
+  with landscaping that shows its age, strong local emphasis on water-wise/drought-tolerant
   design given SoCal water restrictions, mix of hillside and flat
   residential lots).
 - **Primary keyword pattern:** "landscaping Burbank CA" (primary
   first in title tag; H1 slightly different).
-- **Pages:** homepage + one page per validated service. Follow the
-  service page structure in content-writing-rules.md.
+- **Pages (10):** homepage + nine service pages under `/services/`:
+  landscape design & installation, drought-tolerant landscaping & turf
+  removal, artificial turf, sprinkler & irrigation repair, sod, lawn care
+  & maintenance, hardscape & paver patios, landscape lighting, French drain
+  & yard drainage. Follow the service page structure in
+  content-writing-rules.md.
 
 ## Design brief (design-variation.md)
-Written before any CSS. The legacy template (Segoe UI sans, dark header
-with accent pill, soft-shadow cards, dark-to-clear hero gradient) is being
-replaced page by page. New CSS lives in `css/site.css`; a page switches to
-it only when that page is rebuilt, and `css/style.css` is deleted once
-every page has moved.
+Written before any CSS. Every page uses the new design. `css/site.css` is the
+only stylesheet (the legacy `css/style.css` was retired and its few base
+rules were moved into the top of `site.css`).
 - **Palette:** olive-black ink `#232417`, olive `#565d1f` (primary),
   limestone paper `#f3efe3` with a darker tint `#e6e2cc`, clay `#b4532a`
   as the one highlight (call button and quote buttons only). Hue family:
@@ -84,8 +87,8 @@ every page has moved.
   area, final CTA. Services are ruled rows: a large Bitter numeral, the
   text and "Learn more", and a 16:9 photo on the right, with the whole row
   one link. Single wide column (max 1180px), alternating paper and tint
-  bands, one dark olive band for the cost figures and one for the final
-  CTA. Service pages follow the same family.
+  bands, one dark olive band for the cost figures and an ink (`#232417`) band for the
+  final CTA. Service pages follow the same family.
 - **Section rhythm:** left-aligned plain Bitter headings over a dotted
   rule, no pre-title labels, no accent bars.
 - **Images:** 16:9 service photos and banners, 3:4 inline portraits,

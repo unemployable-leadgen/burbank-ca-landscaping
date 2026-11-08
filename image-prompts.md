@@ -144,11 +144,10 @@ Business Profile is approved. No prompt needed for that block.
 
 ## Photos to source (new service pages)
 
-Hardscape and Landscape Lighting now use stand-in photos cut from
-screenshots the owner supplied on 2026-11-08 (raw files kept in the
-git-ignored /originals/screenshots/). They are low resolution (about
-1100-1500 px wide, so the 1600 px bands are slightly upscaled) and are not
-Southern California work. Swap in licensed or original photos when
+Hardscape, Landscape Lighting and French Drain now use AI-generated
+Southern California images the owner supplied on 2026-11-08 (raw files kept
+in the git-ignored /originals/screenshots/). They are generated images, not
+photos of the business's own jobs. Swap in original job photos when
 available: save your photo over the file with the same name (same format
 and pixel size). Pages that still show labeled placeholders are marked below. Look for real, well-lit, residential
 Southern California work, no readable text or logos, no close-up faces.
@@ -171,7 +170,7 @@ Southern California work, no readable text or logos, no close-up faces.
 | `images/landscape-lighting-burbank-ca-row.webp` | 800x450 (16:9) | Same yard as the hero, framed wide. Used for the homepage services row. | set when the row is added |
 | `images/landscape-lighting-burbank-ca-og.jpg` | 1200x630 (JPG) | Same yard, social-share crop. | n/a |
 
-### French Drain & Yard Drainage (`/services/french-drain-yard-drainage`) — labeled placeholders still in place
+### French Drain & Yard Drainage (`/services/french-drain-yard-drainage`) — AI-generated images in place (2026-11-08)
 | File | Size | What to look for | Alt text now in the page |
 |---|---|---|---|
 | `images/french-drain-yard-drainage-burbank-ca-band.webp` | 1600x444 (3.6:1) | Wide shot of a drain being installed or just finished in a residential yard: an open gravel trench with perforated pipe, or a finished gravel strip or catch basin beside a lawn. Keep the subject middle and right; the left third sits under the title box. | "French drain trench with perforated pipe and gravel in a residential yard" |
