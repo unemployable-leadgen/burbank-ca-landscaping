@@ -142,11 +142,15 @@ Business Profile is approved. No prompt needed for that block.
 
 ---
 
-## Photos to source (new service pages, placeholders in place)
+## Photos to source (new service pages)
 
-The new pages ship with labeled placeholder images at the exact sizes
-below. To swap one, save your photo over the file with the same name
-(same format and pixel size). Look for real, well-lit, residential
+Hardscape and Landscape Lighting now use stand-in photos cut from
+screenshots the owner supplied on 2026-11-08 (raw files kept in the
+git-ignored /originals/screenshots/). They are low resolution (about
+1100-1500 px wide, so the 1600 px bands are slightly upscaled) and are not
+Southern California work. Swap in licensed or original photos when
+available: save your photo over the file with the same name (same format
+and pixel size). Pages that still show labeled placeholders are marked below. Look for real, well-lit, residential
 Southern California work, no readable text or logos, no close-up faces.
 
 ### Hardscape & Paver Patios (`/services/hardscape-paver-patios`)
@@ -166,3 +170,12 @@ Southern California work, no readable text or logos, no close-up faces.
 | `images/landscape-lighting-pathway-burbank-ca.webp` | 480x640 (3:4 portrait) | Close-up of a path light or an uplight on a plant or wall at dusk. | "path light and uplit planting at dusk in a Burbank California yard" |
 | `images/landscape-lighting-burbank-ca-row.webp` | 800x450 (16:9) | Same yard as the hero, framed wide. Used for the homepage services row. | set when the row is added |
 | `images/landscape-lighting-burbank-ca-og.jpg` | 1200x630 (JPG) | Same yard, social-share crop. | n/a |
+
+### French Drain & Yard Drainage (`/services/french-drain-yard-drainage`) — labeled placeholders still in place
+| File | Size | What to look for | Alt text now in the page |
+|---|---|---|---|
+| `images/french-drain-yard-drainage-burbank-ca-band.webp` | 1600x444 (3.6:1) | Wide shot of a drain being installed or just finished in a residential yard: an open gravel trench with perforated pipe, or a finished gravel strip or catch basin beside a lawn. Keep the subject middle and right; the left third sits under the title box. | "French drain trench with perforated pipe and gravel in a residential yard" |
+| `images/french-drain-yard-drainage-burbank-ca-band-mobile.webp` | 800x560 (10:7) | A tighter crop of the same trench. | same |
+| `images/french-drain-closeup-burbank-ca.webp` | 480x640 (3:4 portrait) | Close-up of perforated pipe lying in a fabric-lined gravel trench. | "perforated drain pipe in a gravel-lined trench" |
+| `images/french-drain-yard-drainage-burbank-ca-row.webp` | 800x450 (16:9) | Same job, framed wide. Used for the homepage services row. | set when the row is added |
+| `images/french-drain-yard-drainage-burbank-ca-og.jpg` | 1200x630 (JPG) | Same job, social-share crop. | n/a |
