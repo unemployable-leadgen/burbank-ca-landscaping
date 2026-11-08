@@ -58,48 +58,11 @@ file.
   & yard drainage. Follow the service page structure in
   content-writing-rules.md.
 
-## Design brief (design-variation.md)
-Written before any CSS. Every page uses the new design. `css/site.css` is the
-only stylesheet (the legacy `css/style.css` was retired and its few base
-rules were moved into the top of `site.css`).
-- **Palette:** olive-black ink `#232417`, olive `#565d1f` (primary),
-  limestone paper `#f3efe3` with a darker tint `#e6e2cc`, clay `#b4532a`
-  as the one highlight (call button and quote buttons only). Hue family:
-  yellow-green olive. The logo is green, so a green is unavoidable; the
-  nearest registry neighbor is waxahachie-tx-flooring (pine green), which
-  sits ~90 degrees away on the wheel.
-- **Type:** Bitter 700 (headings, slab-leaning serif) / Libre Franklin
-  400, 500, 700 (body). Two families, four weights, `display=swap`.
-- **Shape:** 10px radius everywhere, no borders on blocks (tonal paper
-  panels instead), dotted 1px olive rules between rows, no shadows.
-- **Header:** olive bar, nav right in paper-colored text, the logo on a
-  limestone tab that hangs below the bar, clay call button at the far
-  right, compact at phone width and never inside the collapsed menu.
-- **Hero treatment:** wide, short photo band (about 3.6:1, 220-260px tall) under the header with a
-  palette-tinted overlay that keeps the photo visible, H1 and subhead on
-  the photo in paper-colored text.
-- **Hero composition:** the form card overlaps the bottom edge of the
-  photo band on the right; the phone button and six bold-label specifics
-  sit left under the photo. All of it fits above the fold at a 1440x800
-  laptop.
-- **Page layout:** buyer-intent first. Order after the hero: services,
-  how it works, cost, trust, then FAQ, local, unique sections, service
-  area, final CTA. Services are ruled rows: a large Bitter numeral, the
-  text and "Learn more", and a 16:9 photo on the right, with the whole row
-  one link. Single wide column (max 1180px), alternating paper and tint
-  bands, one dark olive band for the cost figures and an ink (`#232417`) band for the
-  final CTA. Service pages follow the same family.
-- **Section rhythm:** left-aligned plain Bitter headings over a dotted
-  rule, no pre-title labels, no accent bars.
-- **Images:** 16:9 service photos and banners, 3:4 inline portraits,
-  3.6:1 hero band, bare 10px-radius images with no frame.
-- **Components:** steps as plain Bitter numerals in a ruled row, stats as
-  large plain figures with a small label (no tiles), FAQ always open in
-  two columns on desktop, trust points as ruled rows, tables with a heavy
-  olive rule under the header and hairlines between rows.
-- **Icons:** none. Numerals only.
-- **Call button:** fixed in the sticky header at every width, clay, solid,
-  `tel:` link.
+## Design
+`css/site.css` is the only stylesheet and the source of truth for how the site
+looks. Keep new pages consistent with the existing pages by reading that file.
+No separate design brief and no design registry are kept for this site (owner
+decision, 2026-11-08), so do not write one or add a row to any shared list.
 
 ## Related repos (never copy content from these — reference structure only)
 - Burbank, CA window cleaning site (sibling repo, same city, different
@@ -145,11 +108,20 @@ delivery, not just a mental check.
   (https://unemployable-leadgen-form-handler.davideforestali.workers.dev/submit),
   with the honeypot field on every page's form and this site
   registered in that Worker's config
-- Photos: real AI-generated photography in place across all 7 pages,
+- Photos: real AI-generated photography in place across all 10 pages,
   optimized and resized. Prompts/alt text/dimensions documented in
   image-prompts.md for reference. Raw full-resolution originals kept
   locally in /originals/ (git-ignored, not deployed)
 - Logo: real logo image in place (images/burbank-landscaping-co-logo.png),
   used in the header on every page
-- LocalBusiness JSON-LD: present on all 7 pages (HomeAndConstructionBusiness,
+- LocalBusiness JSON-LD: present on all 10 pages (HomeAndConstructionBusiness,
   name/telephone/address/areaServed matching the footer's service-area list)
+
+## Owner decisions (do not reverse without asking)
+- Sales claims stay as written even though the owner has not confirmed them
+  yet (callback within one business day, sprinkler repairs aiming within 48
+  hours, "based in the San Fernando Valley", weekly/biweekly/monthly lawn
+  plans). Do not soften or hedge them.
+- The lighting page keeps its hedged wording on electrical work and permits,
+  since the owner's license status is unknown.
+- Deployed 2026-11-08 to burbanklandscaping.net via `npx wrangler deploy`.
