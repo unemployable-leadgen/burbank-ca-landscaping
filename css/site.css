@@ -451,6 +451,8 @@ img { max-width: 100%; }
 .ft-nav { display: flex; flex-direction: column; gap: 8px; }
 .ft-nav a { font-size: 15.5px; text-decoration: none; }
 .ft-nav a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ft-svc { gap: 6px; }
+.ft-svc a { font-size: 14.5px; }
 .ft-map iframe { display: block; width: 100%; height: 240px; border: 0; border-radius: var(--radius); }
 .ft-copy {
   max-width: var(--wrap);
