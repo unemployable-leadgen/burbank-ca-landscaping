@@ -157,3 +157,12 @@ Southern California work, no readable text or logos, no close-up faces.
 | `images/paver-patio-closeup-burbank-ca.webp` | 480x640 (3:4 portrait) | Close-up of paver joints, a clean edge or a border course. | "close-up of paver joints and edging on a patio in a Burbank California yard" |
 | `images/hardscape-paver-patios-burbank-ca-row.webp` | 800x450 (16:9) | Same patio as the hero, framed wide. Used for the homepage services row. | "paver patio built by Burbank Landscaping Co" (set when the row is added) |
 | `images/hardscape-paver-patios-burbank-ca-og.jpg` | 1200x630 (JPG) | Same patio, social-share crop with the subject centered. | n/a (OG image) |
+
+### Landscape Lighting (`/services/landscape-lighting`)
+| File | Size | What to look for | Alt text now in the page |
+|---|---|---|---|
+| `images/landscape-lighting-burbank-ca-band.webp` | 1600x444 (3.6:1) | Wide dusk or twilight shot of a lit front or back yard: path lights, an uplit tree or wall, warm glow from the house. Keep the subject middle and right; the left third sits under the title box. | "landscape lighting in Burbank CA with path lights and uplit trees at dusk" |
+| `images/landscape-lighting-burbank-ca-band-mobile.webp` | 800x560 (10:7) | A tighter crop of the lit path and planting. | same |
+| `images/landscape-lighting-pathway-burbank-ca.webp` | 480x640 (3:4 portrait) | Close-up of a path light or an uplight on a plant or wall at dusk. | "path light and uplit planting at dusk in a Burbank California yard" |
+| `images/landscape-lighting-burbank-ca-row.webp` | 800x450 (16:9) | Same yard as the hero, framed wide. Used for the homepage services row. | set when the row is added |
+| `images/landscape-lighting-burbank-ca-og.jpg` | 1200x630 (JPG) | Same yard, social-share crop. | n/a |
