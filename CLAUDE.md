@@ -97,9 +97,12 @@ delivery, not just a mental check.
 - End every page with a clear call to action.
 
 ## Current placeholders (flag until replaced)
-- Phone number: (857) 371-3693 (placeholder, same as other rented sites)
+- None.
 
 ## Resolved (no longer placeholders)
+- Phone number: (747) 966-5752 (real number, supplied by the owner 2026-11-16;
+  appears in the header call button, hero, footer and LocalBusiness JSON-LD on
+  all 10 pages as display text and as a tel:+17479665752 link)
 - Domain: burbanklandscaping.net (confirmed real, registered by the
   user; burbanklandscaping.com and landscapingburbank.com were both
   taken, so the site uses the .net fallback per project-instructions.md)
